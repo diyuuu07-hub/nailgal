@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nail Gallery️j </title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:#ffffff;
+  color:#000000;
+}
+
+/* HEADER */
+header{
+  background:#000000;
+  color:#ffffff;
+  text-align:center;
+  padding:50px 15px;
+}
+.logo{
+  width:300px;   /* broad look */
+  max-width:90%;
+  height:auto;
+  margin-bottom:8px;
+}
+.address{
+  font-size:14px;
+  color:#dddddd;
+  margin-bottom:12px;
+  line-height:1.4;
+}
+header p{
+  font-size:20px;
+  opacity:0.9;
+}
+.flash-offer{
+  font-size:10px;
+  font-weight:300;
+  letter-spacing:0.15px;
+}
+.book-slot{
+  margin-top:20px;
+  font-weight:700;
+  font-size:16px;
+  text-align:center;
+}
+
+.book-slot a{
+  color:#ff7eb3;
+  text-decoration:none;
+  margin:0 6px;
+}
+.gallery {
+  max-width: 1100px;        /* gallery ko page ke beech me rakhega */
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 180px;            /* 👈 yahin se choti hogi */
+  object-fit: cover;
+  border-radius: 12px;
+}
+.home-service {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* SECTIONS */
+section{
+  padding:40px 15px;
+  max-width:1100px;
+  margin:auto;
+}
+h2{
+  text-align:center;
+  margin-bottom:25px;
+  letter-spacing:1px;
+}
+
+/* SERVICES */
+.services ul{
+  list-style:none;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+.services li{
+  background:#ffffff;
+  padding:15px;
+  border-radius:12px;
+  border:1px solid #000;
+  text-align:center;
+}
+
+/* HOME SERVICE */
+.home{
+  text-align:center;
+  font-size:20px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;              /* yahan se gap control hota hai */
+    padding: 5px;         /* outer white kam */
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;          /* yahan 2px, 4px, 6px try karo */
+    padding: 4px;     /* outer white kam */
+    margin: 0 auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    margin: 0 !important;   /* force remove */
+}
+}
+@media (max-width: 500px) {
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery img {
+    height: 170px;
+  }
+}
+
+/* OFFER */
+.offer{
+  text-align:center;
+  margin-top:30px;
+}
+.offer p{
+  font-size:18px;
+  margin:6px 0;
+}
+
+/* BOOK SLOT */
+.book-slot{
+  margin-top:25px;
+  font-size:26px;
+  font-weight:900;
+  text-align:center;
+}
+.book-slot a{
+  color:#000;
+  text-decoration:underline;
+}
+
+/* CONTACT */
+.contact{
+  text-align:center;
+  background:#ffffff;
+  padding:30px;
+  border-radius:15px;
+  border:1px solid #000;
+}
+.whatsapp{
+  display:inline-block;
+  margin-top:15px;
+  background:#000000;
+  color:#ffffff;
+  padding:12px 22px;
+  border-radius:30px;
+  text-decoration:none;
+  letter-spacing:1px;
+}
+.booking a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.booking a:hover {
+  color: black;
+}
+
+/* FOOTER */
+footer{
+  background:#000000;
+  color:#ffffff;
+  text-align:center;
+  padding:22px;
+  margin-top:40px;
+  font-weight:bold;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="Images/logo.png" class="logo">
+
+  <p class="address">
+    H17/261, Ground Floor, Sector 7, Rohini,<br>
+    Near Rohini West Metro Station
+  </p>
+
+</header>
+
+<section class="services">
+<h2>Beauty services(for only females)</h2>
+<ul>
+<li>Waxing</li>
+<li>Body Massage</li>
+<li>Facials</li>
+<li>Hair Spa & Wash</li>
+<li>Hydra Treatment</li>
+<li>Nail Extension Service</li>
+<li>Press On Nails</li>
+</ul>
+</section>
+
+<section>
+<h2 class="home-service">HOME SERVICE AVAILABLE</h2>
+<section>
+
+  <h2>Customised Press On Nails </h2>
+
+  <div class="gallery">
+    <img src="Images/IMG-20260116-WA0021.jpg">
+    <img src="Images/IMG-20260116-WA0022.jpg">
+    <img src="Images/IMG-20260116-WA0023.jpg">
+    <img src="Images/IMG-20260116-WA0024.jpg">
+    <img src="Images/IMG-20260116-WA0025.jpg">
+    <img src="Images/IMG-20260116-WA0026.jpg">
+    <img src="Images/IMG-20260116-WA0027.jpg">
+    <img src="Images/IMG-20260116-WA0028.jpg">
+    <img src="Images/IMG-20260116-WA0029.jpg">
+    <img src="Images/IMG-20260116-WA0030.jpg">
+    <img src="Images/IMG-20260116-WA0031.jpg">
+    <img src="Images/IMG-20260116-WA0032.jpg">
+    <img src="Images/IMG-20260116-WA0033.jpg">
+    <img src="Images/IMG-20260116-WA0034.jpg">
+    <img src="Images/IMG-20260116-WA0035.jpg">
+    <img src="Images/IMG-20260116-WA0036.jpg">
+    <img src="Images/IMG-20260116-WA0037.jpg">
+    <img src="Images/IMG-20260116-WA0038.jpg">
+    <img src="Images/IMG-20260116-WA0039.jpg">
+    <img src="Images/IMG-20260116-WA0040.jpg">
+  </div>
+</section>
+
+<div class="offer">
+<p><strong>We Customised Press On Nails as per customer requirment
+</strong></p>
+
+<div class="price-box">
+  <div class="price-title">AVAILABLE PRESS ON PRICES:</div>
+  <div class="price-values">1 FOR ₹349 | 2 FOR ₹600</div>
+</div>
+
+<div class="booking">
+  <p>
+    <strong>BOOK YOUR SLOT :</strong><br>
+
+    <!-- Instagram line -->
+    <a href="https://www.instagram.com/nailgall_/" target="_blank">
+      Instagram : nailgall_
+    </a>
+    <br><br>
+
+    <!-- WhatsApp line -->
+<a href="https://wa.me/919211799722" 
+target="_blank">
+  WhatsApp : +9192117 99722
+</a>
+  </p>
+</div>
+</div>
+</section>
+
+<footer>
+NAIL GALLERY © 2025
+</footer>
+
+<script>
+
+</script>
+
+</body>
+</html>
